@@ -28,8 +28,8 @@ github.com/prometheus/procfs v0.22.0 h1:6q9+/JL9IKAPbCmBrv9n5O5Ty3NKnciV5X7YGw0o
 github.com/prometheus/procfs v0.22.0/go.mod h1:CvmFr/GVhIjIvWJZW3tgkODBQMRIf0EyWMQLHCHab58=
 github.com/sapcc/go-api-declarations v1.25.1 h1:Lrbf8TZY/ARg0J9IrlrObqnXjrzSzmYKQd/L/a71Lsg=
 github.com/sapcc/go-api-declarations v1.25.1/go.mod h1:bJkK8wphzlmUmN5lxBv8BbfxUXMOkW+UiC10xBHXsFs=
-github.com/sapcc/go-bits v0.0.0-20261119170052-2c0267f1a934 h1:DuMT1fJALGwA+0Iqoiq1fLG0v5Lft+tPrFGqb3u7B7w=
-github.com/sapcc/go-bits v0.0.0-20261119170052-2c0267f1a934/go.mod h1:JUBRyNSP5lV7Vwkhz6JnJa9Mx59zKwslqui+Ihd+n1I=
+github.com/sapcc/go-bits v0.0.0-20261126170205-c4438fd89447 h1:Cw6cxTQaNnUeuHP4K1VlXLCwHjwwJb4PcVjY/nrlzeY=
+github.com/sapcc/go-bits v0.0.0-20261126170205-c4438fd89447/go.mod h1:iYFB1a1nZVLaEXp2L158ZOyf3x7shJnEmtlaDUoFRZQ=
 github.com/spf13/pflag v1.1.0 h1:6W6MbVUrnMb8PEhjkqwsVLY7ryuzRfFHF4mQd7L94ag=
 github.com/spf13/pflag v1.1.0/go.mod h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
